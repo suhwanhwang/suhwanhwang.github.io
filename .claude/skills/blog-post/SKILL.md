@@ -82,7 +82,7 @@ tags: [python, requests, tls]
 
 ## 절차
 
-1. `git checkout master && git pull origin master`로 최신 상태에서 시작
+1. `git checkout main && git pull origin main`로 최신 상태에서 시작
 2. `git checkout -b post/<slug>`
 3. 포스트 파일 작성
 4. `bundle exec jekyll build`로 검증 — 경고나 에러가 없어야 한다
@@ -102,7 +102,7 @@ tags: [python, requests, tls]
 5. 커밋 후 `git push -u origin post/<slug>` (`_site` 등 빌드 산출물은 커밋에서 제외)
 6. PR 생성. PR 본문에는 글의 주제와 카테고리를 한두 줄로 요약
    - `gh` CLI가 있으면 `gh pr create`, 없으면(원격 실행 환경 등) GitHub MCP
-     `mcp__github__create_pull_request`를 쓴다. base는 `master`.
+     `mcp__github__create_pull_request`를 쓴다. base는 `main`.
 7. PR 링크를 사용자에게 알려주고, 검토 후 머지하면 된다고 안내
 
-`master`는 브랜치 보호가 걸려 있다(CI `build` 통과 필수). 절대 master에 직접 push하지 말고 반드시 PR을 경유한다.
+`main`는 브랜치 보호가 걸려 있다(CI `build` 통과 필수). 절대 main에 직접 push하지 말고 반드시 PR을 경유한다.
